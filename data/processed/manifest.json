@@ -1,0 +1,11 @@
+{
+  "network": "TransitIQ - Mysore City Bus (KSRTC)",
+  "generated_at": "2026-11-23T14:57:56.953730",
+  "seed": 20260916,
+  "history_days": 180,
+  "routes_count": 10,
+  "stops_count": 79,
+  "buses_count": 22,
+  "trips_count": 25200,
+  "feedback_count": 10760
+}

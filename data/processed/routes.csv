@@ -1,0 +1,11 @@
+route_number,route_name,origin,destination,distance_km,estimated_duration_min,active
+201,City Bus Stand - Chamundi Hill,City Bus Stand (CBS),Chamundi Hill Temple,13.5,35,True
+119,City Bus Stand - Infosys / Hebbal,City Bus Stand (CBS),Infosys Shobha Gate,14.8,40,True
+62,City Bus Stand - Kuvempunagar Depot,City Bus Stand (CBS),Kuvempunagar Bus Depot,8.5,25,True
+95,City Bus Stand - Vijayanagar 4th Stage,City Bus Stand (CBS),Vijayanagar 4th Stage,11.2,30,True
+116,City Bus Stand - Srirangapatna,City Bus Stand (CBS),Srirangapatna Bus Stand,16.0,42,True
+150,City Bus Stand - Bogadi 2nd Stage,City Bus Stand (CBS),Bogadi Ring Road Junction,9.8,28,True
+135,City Bus Stand - J.P. Nagar / Vidyaranyapuram,City Bus Stand (CBS),J.P. Nagar Last Bus Stand,7.6,22,True
+10,City Bus Stand - Bannimantap HUDCO,City Bus Stand (CBS),Bannimantap HUDCO,6.2,20,True
+202,City Bus Stand - KRS Dam (Brindavan Gardens),City Bus Stand (CBS),KRS Dam / Brindavan Gardens,19.5,48,True
+301,Outer Ring Road Circular (Limited Service),City Bus Stand (CBS),City Bus Stand (CBS),22.0,55,False

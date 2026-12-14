@@ -1,0 +1,80 @@
+route_number,stop_name,sequence,latitude,longitude,address,is_active
+201,City Bus Stand (CBS),1,12.3086,76.6531,"CBS Platform 23, K.R. Circle",True
+201,Mysore Palace,2,12.3052,76.6552,"Varaha Gate, Palace South",True
+201,Hardinge Circle,3,12.3081,76.6593,Jayachamarajendra Wadiyar Circle,True
+201,Mysore Zoo,4,12.3022,76.6644,Sri Chamarajendra Zoological Gardens,True
+201,Race Course,5,12.2965,76.6675,Mysore Race Club / Golf Club,True
+201,Administrative Training Institute,6,12.2921,76.673,Lalitha Mahal Road,True
+201,Chamundi Hill Foothills,7,12.285,76.678,Tavarekatte Step Entrance,True
+201,Nandi Cross,8,12.2785,76.6755,Nandi Monolith Bull Cross,True
+201,Chamundi Hill Temple,9,12.2727,76.671,Sri Chamundeshwari Temple Summit,True
+119,City Bus Stand (CBS),1,12.3086,76.6531,"CBS Platform 2, K.R. Circle",True
+119,Mysore Railway Station,2,12.3148,76.6445,"Station Road, Medar Block",True
+119,Metropole Circle,3,12.3115,76.6402,Jhansi Lakshmibai Road,True
+119,Vani Vilas Water Works,4,12.321,76.634,VV Mohalla / Temple Road,True
+119,Gokulam 3rd Stage,5,12.329,76.6235,"Temple Road, Gokulam",True
+119,Vijayanagar Water Tank,6,12.336,76.612,Vijayanagar 1st Stage,True
+119,Sankranthi Circle,7,12.3435,76.608,"Sankranthi Circle, Hebbal",True
+119,Hebbal Industrial Area,8,12.351,76.603,Hebbal Industrial Sub-division,True
+119,Infosys Shobha Gate,9,12.3582,76.598,Infosys Campus Gate 1,True
+62,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 14,True
+62,Sanskrit Pathashala,2,12.3045,76.648,Sayyaji Rao Road,True
+62,Ramaswamy Circle,3,12.3028,76.6432,Ramaswamy Circle,True
+62,Chamarajapuram,4,12.298,76.638,Railway Gate,True
+62,Ballal Circle,5,12.293,76.635,Ashoka Circle,True
+62,Ashokapuram,6,12.289,76.631,Police Station,True
+62,Kuvempunagar Complex,7,12.2858,76.6264,Navodaya Complex,True
+62,Kuvempunagar Bus Depot,8,12.281,76.622,Depot 3,True
+95,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 8,True
+95,Ramaswamy Circle,2,12.3028,76.6432,Ramaswamy Circle,True
+95,Saraswathipuram 1st Main,3,12.306,76.633,Post Office,True
+95,Fire Brigade Circle,4,12.312,76.626,Saraswathipuram Fire Brigade,True
+95,Maruthi Temple,5,12.32,76.615,Gangothri Layout,True
+95,Vijayanagar 2nd Stage,6,12.3275,76.6025,Vijayanagar Club,True
+95,Vijayanagar 4th Stage,7,12.334,76.591,Terminal,True
+116,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 19,True
+116,Gandhi Square,2,12.311,76.654,Gandhi Square,True
+116,Irwin Road,3,12.3135,76.652,Govt Ayurveda College,True
+116,Five Light Circle,4,12.319,76.6545,St. Philomena's Circle,True
+116,Bannimantap Depot,5,12.3361,76.6508,Torchlight Grounds,True
+116,Highway Circle,6,12.348,76.657,Bangalore Highway Circle,True
+116,Siddalingapura,7,12.375,76.669,Subrahmanya Temple,True
+116,Kalastavadi,8,12.398,76.681,Kalastavadi Gate,True
+116,Srirangapatna Bus Stand,9,12.423,76.6946,Srirangapatna Town,True
+150,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 11,True
+150,Ramaswamy Circle,2,12.3028,76.6432,Ramaswamy Circle,True
+150,Saraswathipuram,3,12.306,76.633,8th Main,True
+150,Kukkarahalli Lake,4,12.3105,76.6295,Lake Gate,True
+150,Manasagangotri Campus,5,12.3129,76.6278,University of Mysore Gate,True
+150,AIISH,6,12.314,76.621,Speech & Hearing Institute,True
+150,Bogadi 2nd Stage,7,12.3039,76.6083,Bogadi Stand,True
+150,Bogadi Ring Road Junction,8,12.298,76.595,Outer Ring Road,True
+135,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 16,True
+135,Agrahara Circle,2,12.301,76.651,Agrahara 100ft Road,True
+135,Madhavachar Circle,3,12.294,76.649,Sunnadakeri,True
+135,Vidyaranyapuram,4,12.288,76.6475,Police Station,True
+135,Silk Factory,5,12.282,76.6465,KSIC Silk Factory,True
+135,J.P. Nagar Goblimara,6,12.277,76.647,JP Nagar 2nd Stage,True
+135,J.P. Nagar Last Bus Stand,7,12.2741,76.6482,Water Tank,True
+10,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 5,True
+10,Bamboo Bazar,2,12.318,76.65,Bamboo Bazar,True
+10,St. Philomena's Church,3,12.3213,76.6586,Cathedral Gate,True
+10,Subhash Nagar,4,12.328,76.654,Subhash Nagar,True
+10,Bannimantap Post Office,5,12.333,76.652,Bannimantap B-Layout,True
+10,Bannimantap HUDCO,6,12.339,76.649,HUDCO Stand,True
+202,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 20,True
+202,Mysore Railway Station,2,12.3148,76.6445,Station Road,True
+202,Yadavagiri,3,12.324,76.638,Industrial Estate,True
+202,Vontikoppal Temple,4,12.331,76.632,Temple Junction,True
+202,Kumbarakoppal,5,12.342,76.621,KRS Road,True
+202,Pump House / Belagola,6,12.378,76.592,Belagola,True
+202,KRS Dam / Brindavan Gardens,7,12.4244,76.5724,North Gate,True
+301,City Bus Stand (CBS),1,12.3086,76.6531,CBS Platform 1,True
+301,Suburban Bus Stand,2,12.3113,76.6578,Sub-urban Stand,True
+301,Nazarbad,3,12.31,76.666,Police Station,True
+301,Siddhartha Nagar,4,12.298,76.68,Siddhartha Layout,True
+301,Alanahalli Circle,5,12.285,76.69,T. Narasipura Road,True
+301,Dattagalli Ring Road,6,12.279,76.612,Ring Road,True
+301,Hootagalli Junction,7,12.348,76.578,Industrial Area,True
+301,Highway Circle,8,12.348,76.657,Bannimantap,True
+301,City Bus Stand (CBS),9,12.3086,76.6531,CBS Arrival,True

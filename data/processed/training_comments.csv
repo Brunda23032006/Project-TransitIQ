@@ -1,0 +1,361 @@
+comment,category
+The bus is always packed after 6 PM.,crowding
+"Could not board, completely full at the stop.",crowding
+Standing room only for the entire journey again.,crowding
+"Too many passengers, I was squeezed near the door the whole way.",crowding
+Three buses passed without stopping because they were full.,crowding
+No space to even hold the handrail during rush hour.,crowding
+Overcrowded every single morning on this route.,crowding
+"They need more buses, this one cannot fit everyone.",crowding
+"Had to wait for the next one, no room inside.",crowding
+"Packed like sardines, very uncomfortable ride.",crowding
+Capacity is a real problem between 8 and 9 am.,crowding
+I had to stand for 45 minutes because all seats were taken.,crowding
+Bus was so full the driver went straight past our stop.,crowding
+"Crush load in the evening, impossible to get off at my stop.",crowding
+Far too crowded for a service that runs this infrequently.,crowding
+"People were left behind on the pavement, bus was jammed.",crowding
+"Not enough room for my pram, it was heaving.",crowding
+Every seat occupied and the aisle was blocked with people.,crowding
+"Seriously overloaded, felt unsafe with that many passengers.",crowding
+"Same story daily, sardine tin on wheels.",crowding
+Could barely breathe it was so packed this morning.,crowding
+Waited three buses before one had space for me.,crowding
+The 7pm service is consistently beyond capacity.,crowding
+No seats available and lots of people standing in the aisle.,crowding
+"Overflowing bus, they should add a second vehicle at peak.",crowding
+Was pushed around because there were too many people on board.,crowding
+Never any space when I board at the interchange.,crowding
+"This route needs double deckers, single decker is always full.",crowding
+"Jam packed, had to let two go past.",crowding
+Ridiculous crowding levels for a weekday afternoon.,crowding
+Bus was 25 minutes late this morning.,punctuality
+Service never arrives at the scheduled time.,punctuality
+Waited nearly an hour at the stop for a 15 minute service.,punctuality
+Left the terminus early so I missed it completely.,punctuality
+"Constant delays on this route, timetable is fiction.",punctuality
+Two buses came at once after a 40 minute gap.,punctuality
+Arrived at work late again because of the bus.,punctuality
+The app said 4 minutes for twenty minutes straight.,punctuality
+Departure was delayed with no explanation given.,punctuality
+"Timetable says every 10 minutes, reality is every 30.",punctuality
+Bus simply never turned up.,punctuality
+"Cancelled without notice, had to find another way home.",punctuality
+Chronic lateness in the mornings on this service.,punctuality
+Scheduled 7:15 departure did not leave until 7:48.,punctuality
+Missed my connection because the bus ran behind.,punctuality
+"Late every day this week, it is becoming a joke.",punctuality
+"Bunching is terrible, three together then nothing.",punctuality
+"The service is unreliable, I cannot plan around it.",punctuality
+Half an hour behind schedule on a Sunday.,punctuality
+"It departed before the posted time, that is worse than late.",punctuality
+Waited in the rain for 35 minutes past the due time.,punctuality
+Punctuality has got noticeably worse this month.,punctuality
+Ghost bus disappeared off the tracker again.,punctuality
+Journey took twice as long as advertised.,punctuality
+No bus for 50 minutes during the evening peak.,punctuality
+"Always running behind, never once on time.",punctuality
+The delay made me miss a hospital appointment.,punctuality
+Turned up 12 minutes early and did not wait.,punctuality
+Frequency is advertised as high but the wait is always long.,punctuality
+Erratic timings make this route useless for commuting.,punctuality
+The floor was covered in litter and sticky patches.,cleanliness
+Seats had food stains all over them.,cleanliness
+"Smelled awful inside, clearly not cleaned in days.",cleanliness
+Rubbish left on every other seat.,cleanliness
+"Windows were filthy, could not see out.",cleanliness
+Someone had been sick and it was not cleared up.,cleanliness
+Dirty and dusty interior throughout.,cleanliness
+There was chewing gum stuck to my seat.,cleanliness
+The bus smelled strongly of urine.,cleanliness
+Empty bottles rolling around the floor.,cleanliness
+"Grubby handrails, felt unhygienic to hold on.",cleanliness
+Mud and leaves trodden all through the aisle.,cleanliness
+Newspapers and wrappers piled under the seats.,cleanliness
+Upholstery is stained and torn.,cleanliness
+"Really needs a deep clean, it is grim inside.",cleanliness
+Sticky floor made a horrible noise when walking.,cleanliness
+Cleanliness standards have dropped a lot recently.,cleanliness
+Spilled drink was never wiped up from the previous trip.,cleanliness
+The whole vehicle was in a poor and dirty state.,cleanliness
+Bins overflowing at the front of the bus.,cleanliness
+Graffiti scratched into the windows and panels.,cleanliness
+"Smelly and unpleasant, I moved to another seat.",cleanliness
+"Dust everywhere, my clothes were marked afterwards.",cleanliness
+Seat was wet and nobody had checked it.,cleanliness
+Hygiene on this service is genuinely poor.,cleanliness
+Litter had clearly been there since the morning.,cleanliness
+Interior is shabby and never appears to be maintained.,cleanliness
+Foul odour near the back seats.,cleanliness
+The floor had not been swept at all.,cleanliness
+Crumbs and rubbish across most of the rear seats.,cleanliness
+Driver skipped the university stop.,service_driver
+The driver was rude when I asked about the fare.,service_driver
+"Driving was aggressive, braking far too hard.",service_driver
+Driver refused to lower the ramp for a wheelchair user.,service_driver
+He shouted at a passenger for no reason.,service_driver
+Driver was on his phone while driving.,service_driver
+Pulled away while I was still walking to my seat.,service_driver
+Staff member was unhelpful and dismissive.,service_driver
+Driver would not let me board with my bicycle despite the policy.,service_driver
+"Very polite driver, waited for an elderly passenger.",service_driver
+The driver ignored me signalling at the stop.,service_driver
+Rough gear changes made the ride very uncomfortable.,service_driver
+Driver took a phone call and missed a turning.,service_driver
+Attitude from the conductor was unacceptable.,service_driver
+Driver did not announce any of the stops.,service_driver
+"Excellent driver, very careful and courteous throughout.",service_driver
+He slammed the doors on a passenger trying to board.,service_driver
+Driver argued with a customer over change.,service_driver
+"Speeding between stops, felt genuinely unsafe.",service_driver
+No help offered to a passenger struggling with bags.,service_driver
+Driver was smoking at the wheel.,service_driver
+Rude response when I asked which stop to get off at.,service_driver
+Driver drove past me even though I had my hand out.,service_driver
+"Very abrupt manner, made me feel unwelcome.",service_driver
+"The driver helped me find the right connection, really appreciated.",service_driver
+"Careless driving, people were thrown forward at the lights.",service_driver
+Driver started moving before the elderly lady sat down.,service_driver
+Staff did not respond when I reported a problem on board.,service_driver
+Unprofessional conduct from the driver this evening.,service_driver
+Driver was friendly and made sure everyone got off safely.,service_driver
+The stop near the hospital has been removed with no notice.,route_stop
+Route was diverted and I ended up miles from home.,route_stop
+"No shelter at this stop, soaked waiting in the rain.",route_stop
+The bus does not serve the industrial estate any more.,route_stop
+Timetable at the stop is out of date and unreadable.,route_stop
+This route should extend to the train station.,route_stop
+Stop has been moved without any signage explaining it.,route_stop
+The diversion adds twenty minutes to my journey.,route_stop
+"No bus stop marker at all, just a pole.",route_stop
+Route change means I now need two buses instead of one.,route_stop
+"The stop is badly placed, right on a blind corner.",route_stop
+Please add a stop near the new housing development.,route_stop
+Roadworks diversion has been in place for months.,route_stop
+Bus terminates early and does not complete the route.,route_stop
+The last three stops were not served at all.,route_stop
+"No seating or lighting at this stop, feels unsafe at night.",route_stop
+Route map on the shelter shows the old path.,route_stop
+This service no longer connects to the shopping centre.,route_stop
+The stop announcement board has been broken for weeks.,route_stop
+Route takes a pointlessly long way round.,route_stop
+Would be much better if it served the college directly.,route_stop
+"Stop is inaccessible for wheelchairs, high kerb and no ramp.",route_stop
+Bus turned off the normal route with no announcement.,route_stop
+Missing stop sign means visitors have no idea where to wait.,route_stop
+The route duplicates another service and misses our area.,route_stop
+Shelter glass has been smashed for a fortnight.,route_stop
+Journey now requires a long walk because the stop closed.,route_stop
+The diverted route does not pass the medical centre.,route_stop
+Please restore the evening stop at the leisure centre.,route_stop
+Stop location floods badly whenever it rains.,route_stop
+The ticket machine would not take my card.,other
+Fares have gone up again with no improvement in service.,other
+"Heating was broken, freezing for the whole trip.",other
+Air conditioning did not work on a very hot day.,other
+The contactless reader was out of order.,other
+Wifi advertised on board but it never connects.,other
+No response to the complaint I submitted last month.,other
+"Overall a perfectly fine journey, nothing to report.",other
+The bell was not working so I nearly missed my stop.,other
+App keeps crashing when I try to buy a ticket.,other
+"Good value for the price, no issues today.",other
+Seat was broken and could not be used.,other
+Very loud engine noise the whole way.,other
+Lighting inside was flickering constantly.,other
+Refund request has been ignored for three weeks.,other
+The USB charging point did not work.,other
+Ticket price seems high compared to neighbouring areas.,other
+Windows would not open on a very warm afternoon.,other
+Announcement system was far too loud.,other
+"Pleasant journey overall, no complaints at all.",other
+My season ticket was not recognised by the scanner.,other
+"Suspension is worn out, very bumpy ride.",other
+Door kept opening and closing at the stop.,other
+No information provided during the service disruption.,other
+The whole trip was fine and comfortable.,other
+Customer service line puts you on hold forever.,other
+Engine cut out twice during the journey.,other
+Lost property process is impossible to navigate.,other
+Everything was satisfactory on this trip.,other
+The screen showing next stops was blank.,other
+"Absolutely rammed, I gave up and walked instead.",crowding
+Wedged in by the doors for six stops.,crowding
+Bus reached maximum load before it even left the depot road.,crowding
+There is simply nowhere to put your feet at peak.,crowding
+Had my bag crushed against me the entire ride.,crowding
+"They let far too many people on, it felt dangerous.",crowding
+Queue at the stop was longer than the bus could take.,crowding
+Shoulder to shoulder from start to finish.,crowding
+Second bus in a row I could not get onto.,crowding
+Standing the whole way with a heavy shopping load.,crowding
+Vehicle is too small for the demand on this corridor.,crowding
+"Aisle completely blocked, nobody could move to the exit.",crowding
+Left four of us behind because there was no more space.,crowding
+Unbearable press of bodies in the school run window.,crowding
+Bus filled up within two stops of the start.,crowding
+Not a single free seat from the first stop onward.,crowding
+Far more passengers on board than seats provided.,crowding
+Had to travel on the step because the floor was taken.,crowding
+Passengers were pressed against the windscreen area.,crowding
+Demand far exceeds what one vehicle can carry here.,crowding
+Even the wheelchair bay was occupied by standing riders.,crowding
+Getting off required pushing through a wall of people.,crowding
+Morning service is beyond what feels safe to load.,crowding
+Too many riders for the number of vehicles allocated.,crowding
+Every departure is at full load these days.,crowding
+Pushed and shoved just to reach the exit door.,crowding
+Volume of passengers makes this journey miserable.,crowding
+No chance of a seat unless you board at the terminus.,crowding
+It was shoulder to shoulder even at ten in the morning.,crowding
+Service cannot cope with the number of people using it.,crowding
+Sat at the stop for 40 minutes with nothing arriving.,punctuality
+Departure board said due for ages then it vanished.,punctuality
+Consistently behind the published times all week.,punctuality
+The 8:05 has not run on time once this month.,punctuality
+Gap of over an hour in the middle of the day.,punctuality
+Turned up so late my whole morning was wrecked.,punctuality
+No service at all for the first two scheduled runs.,punctuality
+Ran ahead of time and left before anyone could board.,punctuality
+Reliability on this corridor has collapsed.,punctuality
+Three in convoy then a 45 minute void.,punctuality
+The posted intervals bear no relation to reality.,punctuality
+Lost an hour of my day to a service that never came.,punctuality
+Advertised as frequent but I always wait ages.,punctuality
+Kept us sitting at the stand well past departure.,punctuality
+Journey overran by 25 minutes with no reason given.,punctuality
+Arrived so far behind that I missed the last train.,punctuality
+Timings are completely unpredictable now.,punctuality
+Waited so long in the cold I had to go back inside.,punctuality
+Nothing ran for the entire evening peak.,punctuality
+The departure I needed was pulled without warning.,punctuality
+Runs were dropped three days running this week.,punctuality
+Buses are never where the tracker says they are.,punctuality
+Sat idle at a stand for ten minutes losing time.,punctuality
+Due in two minutes stayed on screen for half an hour.,punctuality
+Left the stand ahead of the printed departure.,punctuality
+Chronically behind time on every trip I take.,punctuality
+Whole timetable seems to have been abandoned.,punctuality
+Missed a job interview because it ran so far behind.,punctuality
+Intervals between services are wildly inconsistent.,punctuality
+Not one departure today ran to the published time.,punctuality
+Seat fabric was soaked and nobody had noticed.,cleanliness
+Wrappers and cans strewn down the whole aisle.,cleanliness
+"Smears across every pane, could not see my stop.",cleanliness
+A genuinely unpleasant stench throughout the saloon.,cleanliness
+Something had been spilled and left to dry on my seat.,cleanliness
+Filth built up in the corners of the lower deck.,cleanliness
+Upper deck was in a disgusting state.,cleanliness
+Grime all over the poles and grab handles.,cleanliness
+Takeaway boxes abandoned on three separate seats.,cleanliness
+Interior looked like it had not been touched in a week.,cleanliness
+Muck trodden right through from front to back.,cleanliness
+Had to stand because both seats near me were soiled.,cleanliness
+Overpowering smell of stale food inside.,cleanliness
+Dried mud caked across the floor covering.,cleanliness
+Seat backs marked with what looked like grease.,cleanliness
+Nobody clears the vehicles between runs.,cleanliness
+Sanitary state of this bus was appalling.,cleanliness
+"Sticky residue on the armrest, quite revolting.",cleanliness
+"Scuffed and stained throughout, badly kept.",cleanliness
+"Cobwebs in the window corners, genuinely neglected.",cleanliness
+Discarded tickets covering the rear bench.,cleanliness
+Smells of damp and mildew every time I ride it.,cleanliness
+Window ledges thick with dust.,cleanliness
+Presentation of the vehicle was really poor.,cleanliness
+Something unpleasant smeared on the handrail.,cleanliness
+Rubbish piled where the bin should have been emptied.,cleanliness
+Floor covering is stained beyond recovery.,cleanliness
+Would not want to sit down in that condition.,cleanliness
+Vehicle presentation standards are clearly slipping.,cleanliness
+Litter in the luggage rack from a previous trip.,cleanliness
+Was spoken to very sharply for asking a simple question.,service_driver
+Pulled off before an elderly man had reached a seat.,service_driver
+"Behind the wheel while texting, I saw it clearly.",service_driver
+Would not deploy the ramp despite being asked twice.,service_driver
+Snapped at a woman with a pushchair.,service_driver
+Harsh acceleration threw standing riders backwards.,service_driver
+Went sailing past me with my arm clearly out.,service_driver
+"Wonderful chap, waited while I ran for it.",service_driver
+No acknowledgement at all when I said good morning.,service_driver
+"Very heavy on the brakes, people lost their footing.",service_driver
+Dismissed my question about the fare cap entirely.,service_driver
+Closed the doors on someone trying to step aboard.,service_driver
+"Brilliant with a confused tourist, took real care.",service_driver
+Raised his voice at a child on board.,service_driver
+Overtook far too close to a cyclist.,service_driver
+Never called out a single stop the whole trip.,service_driver
+Rolled his eyes when I asked for a receipt.,service_driver
+Kind and patient with someone who was struggling.,service_driver
+Drove through a stop where people were clearly waiting.,service_driver
+Refused to wait ten seconds for a running passenger.,service_driver
+Complete lack of courtesy from the person driving.,service_driver
+Went out of his way to check I got the right one.,service_driver
+Argued loudly with a passenger about a ticket.,service_driver
+Took a corner so fast that bags went flying.,service_driver
+Would not answer when I asked about a connection.,service_driver
+Made a point of helping a blind passenger board safely.,service_driver
+Very curt and short with everyone boarding.,service_driver
+Operating the vehicle carelessly through the junction.,service_driver
+Ignored a wheelchair user waiting at the kerb.,service_driver
+Professional and calm despite a difficult passenger.,service_driver
+The pick up point has vanished with no explanation.,route_stop
+Sent on a long detour that added half an hour.,route_stop
+"Nowhere to shelter, completely exposed to the weather.",route_stop
+No longer calls anywhere near the business park.,route_stop
+Posted departure list is faded and illegible.,route_stop
+Really ought to continue as far as the interchange.,route_stop
+Boarding point relocated with zero notice to anyone.,route_stop
+The alternative path adds a huge amount to my trip.,route_stop
+There is no pole or flag marking where to wait.,route_stop
+Now takes two separate journeys where it used to be one.,route_stop
+Waiting area is on a dangerous bend with no visibility.,route_stop
+"The new estate has no service at all, please extend it.",route_stop
+Temporary path has been in force since the spring.,route_stop
+Finishes short of the advertised end point.,route_stop
+Ran past three boarding points without calling.,route_stop
+"Pitch black there at night, feels very unsafe waiting.",route_stop
+Wall diagram still shows the pattern from two years ago.,route_stop
+Link to the retail park has been severed.,route_stop
+Display at the waiting area has been dead for a month.,route_stop
+Path taken is needlessly circuitous.,route_stop
+Should call directly at the sixth form site.,route_stop
+Kerb is far too high for anyone with mobility needs.,route_stop
+Deviated from the normal path without telling anyone.,route_stop
+"Unmarked waiting point, newcomers have no idea.",route_stop
+Overlaps another service and skips our neighbourhood.,route_stop
+Panel at the waiting area smashed and never repaired.,route_stop
+Closure means a fifteen minute walk each way now.,route_stop
+Alternative path bypasses the surgery completely.,route_stop
+Please bring back the late call at the sports centre.,route_stop
+Waiting area turns into a puddle in any rain.,route_stop
+Card reader declined a perfectly good card.,other
+Another price rise and nothing has got better.,other
+"No heat at all, I could see my breath.",other
+Cooling system dead on the hottest day of the year.,other
+Payment terminal was showing a fault code.,other
+Onboard internet has never once worked for me.,other
+Nobody has replied to my message from weeks ago.,other
+"Straightforward trip, genuinely nothing to flag.",other
+Stop request button was dead so I had to shout.,other
+Booking app fell over at the payment screen.,other
+Reasonable fare and a decent enough journey.,other
+My seat was cracked and unusable.,other
+Engine noise was deafening the entire way.,other
+Interior lights kept cutting in and out.,other
+Still chasing money back after a month of emails.,other
+Charging socket at my seat was dead.,other
+Costs noticeably more than the next town over.,other
+"No ventilation at all in that heat, windows sealed.",other
+Automated voice announcements far too loud.,other
+"Comfortable trip, no issues whatsoever.",other
+Travel pass rejected even though it is valid.,other
+"Ride quality is terrible, something is wrong underneath.",other
+Doors cycled open and shut repeatedly for no reason.,other
+Zero communication during a lengthy hold up.,other
+"All fine, exactly as expected.",other
+Helpline kept me on hold then disconnected.,other
+Vehicle broke down and we all had to get off.,other
+Trying to report lost property is a nightmare.,other
+No problems to report on this occasion.,other
+Next stop display was blank for the whole trip.,other

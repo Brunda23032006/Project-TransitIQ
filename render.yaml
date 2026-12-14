@@ -1,0 +1,53 @@
+# Render Blueprint: the FastAPI backend plus a managed PostgreSQL database.
+#
+#   Render dashboard -> New -> Blueprint -> pick this repository.
+#
+# After the first deploy, copy the service URL into the frontend's
+# VITE_API_BASE_URL (Vercel) and put the frontend URL into CORS_ORIGINS below.
+# The frontend is deployed separately (see frontend/vercel.json and
+# docs/DEPLOYMENT.md).
+
+services:
+  - type: web
+    name: transit-insight-api
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: |
+      pip install -r backend/requirements.txt
+      cd backend && python -m app.ai.classifier --train
+    # First boot seeds the demo data (the seed script exits without changes
+    # when data already exists); every boot re-anchors the demo history to
+    # today (DEMO_REFRESH_DATES) so the "last 30 days" never runs dry.
+    startCommand: |
+      python scripts/seed_database.py || true
+      cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: transit-insight-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        # Replace with the deployed frontend origin(s), comma-separated.
+        value: https://your-frontend.vercel.app
+      - key: AI_ENABLED
+        value: "true"
+      - key: DEMO_REFRESH_DATES
+        value: "true"
+      - key: ADMIN_TOKEN
+        # Protects DELETE endpoints and POST /admin/reset-demo. Read it from
+        # the service's Environment tab and keep it with the submission notes.
+        generateValue: true
+      - key: SECRET_KEY
+        generateValue: true
+      - key: LOG_LEVEL
+        value: INFO
+
+databases:
+  - name: transit-insight-db
+    plan: free
+    databaseName: transport
+    user: transport
